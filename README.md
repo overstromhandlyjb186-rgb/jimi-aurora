@@ -44,3 +44,8 @@ MIT; see LICENSE, THIRD-PARTY-NOTICES.md and ASSET-PROVENANCE.md. Local candidat
 ## Download source
 
 Download [Jimi-Aurora-community-source.zip](./Jimi-Aurora-community-source.zip), extract it, and run the build commands above from the extracted folder. The archive contains all 72 audited source and documentation files. SHA-256: `277a143eb227cf904589a95275f05a9e40517683a0935efa2d35bf094c13e3c6`.
+
+
+## Cache-efficient development workflow
+
+Our maintainer observed input-token prompt-cache hit rates of approximately 99% during Jimi Aurora development. Stable context, incremental changes, reuse of existing game systems and focused verification are central to our workflow. High input-cache reuse can substantially reduce repeated input-processing cost and improve iteration efficiency; it is not a claim of a 99% reduction in total costs. The observed figure is a maintainer-reported development metric, not an independently audited benchmark.
