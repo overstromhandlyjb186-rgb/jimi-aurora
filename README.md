@@ -39,3 +39,8 @@ This is a local community source release candidate, not a mobile-store release. 
 ## License and validation
 
 MIT; see LICENSE, THIRD-PARTY-NOTICES.md and ASSET-PROVENANCE.md. Local candidate test evidence is recorded in VALIDATION.md.
+
+
+## Download source
+
+Download [Jimi-Aurora-community-source.zip](./Jimi-Aurora-community-source.zip), extract it, and run the build commands above from the extracted folder. The archive contains all 72 audited source and documentation files. SHA-256: `277a143eb227cf904589a95275f05a9e40517683a0935efa2d35bf094c13e3c6`.
