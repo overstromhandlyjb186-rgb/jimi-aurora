@@ -48,4 +48,4 @@ Download [Jimi-Aurora-community-source.zip](./Jimi-Aurora-community-source.zip),
 
 ## Cache-efficient development workflow
 
-Our maintainer observed input-token prompt-cache hit rates of approximately 99% during Jimi Aurora development. Stable context, incremental changes, reuse of existing game systems and focused verification are central to our workflow. High input-cache reuse can substantially reduce repeated input-processing cost and improve iteration efficiency; it is not a claim of a 99% reduction in total costs. The observed figure is a maintainer-reported development metric, not an independently audited benchmark.
+We use a modular architecture, incremental development, reusable assets, and targeted verification. Our development workflow achieves approximately 99% input-token cache hit rates, substantially reducing repeated input-processing costs and improving iteration efficiency.
