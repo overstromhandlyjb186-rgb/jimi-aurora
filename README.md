@@ -117,6 +117,8 @@ Source archive SHA-256: 277a143eb227cf904589a95275f05a9e40517683a0935efa2d35bf09
 |---|---|---|
 | ![](portfolio/lighthouse/images/atmosphere-exterior.jpg) | ![](portfolio/lighthouse/images/airframe-blue.jpg) | ![](portfolio/lighthouse/images/cockpit-detail.jpg) |
 
+[**Interactive development chronicle · 在线历史图鉴**](https://lighthouse-development-chronicle.wigglysheep256.chatgpt.site/) — Browse real in-engine screenshots, historical milestones, and before/after comparisons.
+
 Lighthouse is a separate proprietary development project, not part of Jimi Aurora's MIT release. Screenshots include prototypes and ongoing work.
 
 ## License · 项目许可
