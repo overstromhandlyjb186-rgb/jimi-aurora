@@ -1,13 +1,21 @@
 # Lighthouse / 灯塔
 
 **An original single-player science-fiction space exploration and life-simulation game.**  
-Development preview: 0.31.0-window (December 26, 2026). Still in development.
+Development showcase, updated January 2, 2027. Still in development.
 
-![Lighthouse orbital station](images/71-development.jpg)
+![Lighthouse orbital megastructure — actual in-engine whitebox](images/2027-01-02-orbital-station.jpg)
+
+### New station whitebox / 新空间站白模
+
+Our latest station prototype moves beyond primitive-based procedural geometry to **precision-oriented parametric solid modeling**, reusable components and native-engine assembly. This enables more coherent multi-level architecture and much richer structural detail at both city and station scales. The views below and above are rendered from the same three-dimensional model in our own engine.
+
+![Interior of the orbital ring city — actual in-engine whitebox](images/2027-01-02-ring-city.jpg)
+
+*January 2, 2027 — geometry and design milestone; gameplay integration, final materials and lighting remain in development. These are development screenshots, not concept art or a released build.*
 
 Lighthouse combines an explorable orbital megastructure with player-controlled spaceflight, surface landings, port logistics, housing and everyday life. Built on a custom C# / .NET Framework 4.8 and OpenGL engine, it uses procedural geometry and materials, a layered world and reusable systems.
 
-### Current development snapshot
+### Earlier gameplay development snapshot (December 26, 2026)
 
 - Pilot a spacecraft from orbital ports toward lunar and Martian locations, approach and land at suitable locations, disembark, explore and return. Travel is compressed and regions use different reference frames.
 - Explore an Earth-orbit station, lunar and Martian bases, transport facilities and near-Sun installations.
