@@ -109,9 +109,9 @@ Source archive SHA-256: 277a143eb227cf904589a95275f05a9e40517683a0935efa2d35bf09
 
 ## 🛰️ Another project by the maintainer: Lighthouse / 灯塔
 
-[<img src="portfolio/lighthouse/images/71-development.jpg" alt="Lighthouse orbital station, actual in-engine development screenshot" width="100%">](portfolio/lighthouse/README.md)
+[<img src="portfolio/lighthouse/images/2027-01-02-orbital-station.jpg" alt="Lighthouse orbital station, January 2027 in-engine whitebox" width="100%">](portfolio/lighthouse/README.md)
 
-**Lighthouse** is an original 3D science-fiction space exploration and life-simulation project built on a custom C# / OpenGL engine. Explore its evolving orbital cities, spacecraft, planetary environments and living systems in the [project showcase and development history](portfolio/lighthouse/README.md).
+**Lighthouse** is an original 3D science-fiction space exploration and life-simulation project built on a custom C# / OpenGL engine. The January 2027 station whitebox introduces a new parametric solid-modeling approach for detailed, reusable architecture. Explore the [project showcase and development history](portfolio/lighthouse/README.md).
 
 | Atmospheric combat | Airframe details | Cockpit |
 |---|---|---|
